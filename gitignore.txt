@@ -1,0 +1,5 @@
+node_modules/
+.crystal/
+lib/
+*.log
+.DS_Store
